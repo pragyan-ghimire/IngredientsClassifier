@@ -1,0 +1,19 @@
+{
+    "model": "DenseNet121",
+    "num_classes": 51,
+    "training_samples": 3990,
+    "validation_samples": 511,
+    "epochs_trained": 30,
+    "final_training_accuracy": 0.90625,
+    "final_validation_accuracy": 0.9520833492279053,
+    "best_validation_accuracy": 0.9520833492279053,
+    "test_accuracy": 0.9549902152641878,
+    "precision_macro": 0.96068699018526,
+    "recall_macro": 0.9552764793567926,
+    "f1_score_macro": 0.9525904103869629,
+    "batch_size": 32,
+    "image_size": [
+        224,
+        224
+    ]
+}
